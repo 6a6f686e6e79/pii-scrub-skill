@@ -1,0 +1,22 @@
+{
+  "name": "pii-scrub",
+  "owner": {
+    "name": "6a6f686e6e79",
+    "email": "6a6f686e6e79@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "PII scrub skill for sanitizing files before external sharing",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "pii-scrub",
+      "description": "Sanitize files for external sharing - bug reports, GitHub issues, support tickets, log dumps. Pattern-based regex substitution plus user-supplied context tokens, with mandatory audit and re-audit.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/pii-scrub"
+      ]
+    }
+  ]
+}
